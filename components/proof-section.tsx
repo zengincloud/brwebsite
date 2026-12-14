@@ -13,10 +13,12 @@ export function ProofSection() {
   return (
     <section id="proof" className="py-28 px-4 sm:px-6 lg:px-8 bg-[var(--sand-2)]">
       <div className="max-w-5xl mx-auto">
-        <SectionBadge>What changes for your team?</SectionBadge>
-        <Heading size="8" weight="bold" className="tracking-tight mb-14">
-          Reps spend their day with customers, not in software.
-        </Heading>
+        <div className="pb-12">
+          <SectionBadge>What changes for your team?</SectionBadge>
+          <Heading size="8" weight="bold" className="tracking-tight">
+            Reps spend their day with customers, not in software.
+          </Heading>
+        </div>
 
         <Grid columns={{ initial: "1", sm: "2", lg: "4" }} gap="5" className="mb-16">
           {metrics.map((metric) => (

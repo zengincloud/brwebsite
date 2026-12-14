@@ -3,6 +3,10 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqs = [
   {
+    question: "What makes you different from the other tools?",
+    answer: "We're focused on manufacturing and industrial sales, which means we build for how your reps actually sell: phone calls, quotes, long follow-up cycles, and repeat customers. Most sales tools are built for software companies and tech startups, and it shows. boilerroom puts calling, follow-ups, and notes in one place, works with the CRM you already have, and doesn't ask your reps to learn a pile of new software.",
+  },
+  {
     question: "What do \"prospecting\" and \"sequencing\" mean?",
     answer: "Prospecting is finding the right contacts at the companies you want to sell to. Sequencing is a set of follow-ups (calls, emails, LinkedIn messages) scheduled in order, so no lead or quote goes quiet.",
   },
