@@ -62,7 +62,7 @@ export function SolutionSection() {
         <div className="mb-16">
           <SectionBadge>What does it actually do?</SectionBadge>
           <Heading size="8" weight="bold" className="tracking-tight max-w-2xl">
-            One place for everything your reps do to win business.
+            One place for everything to win business.
           </Heading>
           <Text size="4" color="gray" className="mt-4 max-w-2xl block leading-relaxed">
             Find contacts, call, follow up, record, and sync, all in one place.
