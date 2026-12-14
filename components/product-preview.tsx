@@ -23,7 +23,7 @@ function DashboardView() {
   const targets = [
     { label: "Calls", value: 400, goal: 500, pct: 80 },
     { label: "Emails", value: 35, goal: 40, pct: 88 },
-    { label: "LinkedIn", value: 15, goal: 20, pct: 75 },
+    { label: "Follow-Ups", value: 15, goal: 20, pct: 75 },
   ]
   return (
     <div className="flex-1 p-5 flex flex-col gap-4 overflow-hidden">
