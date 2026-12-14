@@ -1,11 +1,12 @@
 import { Heading, Text, Grid, Card } from "@radix-ui/themes"
 import { SectionBadge } from "@/components/section-badge"
 
+// TODO: unsourced draft numbers. Replace with real customer data before launch.
 const metrics = [
-  { value: "[XX]%", label: "Less time on admin, data entry, and switching between tools [placeholder]" },
-  { value: "[X]×", label: "More time talking to customers, not prepping to talk to them [placeholder]" },
-  { value: "[X]×", label: "More accounts covered per rep, same headcount [placeholder]" },
-  { value: "[XX]%", label: "Fewer quotes and leads going cold [placeholder]" },
+  { value: "40%", label: "Less time on admin, data entry, and switching between tools" },
+  { value: "2×", label: "More time talking to customers, not prepping to talk to them" },
+  { value: "1.5×", label: "More accounts covered per rep, same headcount" },
+  { value: "30%", label: "Fewer quotes and leads going cold" },
 ]
 
 export function ProofSection() {

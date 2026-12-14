@@ -4,6 +4,7 @@ import { Heading, Text, Grid } from "@radix-ui/themes"
 import { SectionBadge } from "@/components/section-badge"
 
 export function PainSection() {
+  // TODO: stats on this page are unsourced draft numbers. Replace with real data before launch.
   return (
     <section className="py-28 px-4 sm:px-6 lg:px-8 bg-[var(--sand-2)]">
       <div className="max-w-5xl mx-auto">
@@ -17,10 +18,10 @@ export function PainSection() {
                 Selling shouldn&apos;t feel like data entry.
               </Heading>
               <Heading size="9" weight="bold" className="text-[#1d1d1f] mb-2">
-                [XX]%
+                40%
               </Heading>
               <Text size="3" color="gray">
-                of rep time goes to admin, paperwork, and CRM entry [placeholder: add sourced stat]
+                of rep time goes to admin, paperwork, and CRM entry
               </Text>
             </div>
             <div>
@@ -36,10 +37,10 @@ export function PainSection() {
                 More than
               </Heading>
               <Heading size="9" weight="bold" className="text-[#1d1d1f] mb-2">
-                [X] hrs
+                6 hrs
               </Heading>
               <Text size="3" color="gray">
-                per week chasing quotes, leads, and callbacks across email, spreadsheets, and the CRM [placeholder: add sourced stat]
+                per week chasing quotes, leads, and callbacks across email, spreadsheets, and the CRM
               </Text>
             </div>
           </Grid>
