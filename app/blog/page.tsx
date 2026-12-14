@@ -10,6 +10,14 @@ export const dynamic = "force-dynamic"
 
 const posts = [
   {
+    slug: "how-a-building-materials-company-sells",
+    category: "Playbook",
+    title: "How a building materials company sells to contractors (and how it uses boilerroom to do it)",
+    excerpt:
+      "Who the ideal customer is, how reps find them, and how calls and follow-ups keep quotes from going cold, walked through for a regional building materials supplier.",
+    readTime: "7 min read",
+  },
+  {
     slug: "how-to-sell-to-manufacturers",
     category: "Playbook",
     title: "How to sell to manufacturers: a playbook for outbound reps",
