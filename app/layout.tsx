@@ -45,6 +45,8 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "boilerroom",
+  alternateName: ["boilerroom.ai", "Boiler Room AI", "Boilr AI", "boilerroom sales software"],
+  url: "https://boilerroom.ai",
   applicationCategory: "BusinessApplication",
   description:
     "Sales software that puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
