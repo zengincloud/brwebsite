@@ -10,6 +10,14 @@ export const dynamic = "force-dynamic"
 
 const posts = [
   {
+    slug: "how-to-sell-to-manufacturers",
+    category: "Playbook",
+    title: "How to sell to manufacturers: a playbook for outbound reps",
+    excerpt:
+      "Most manufacturers are small, phone-first, and spread across the plant and the front office. Here's who to call, when, and what to say.",
+    readTime: "7 min read",
+  },
+  {
     slug: "build-your-own-boilerroom-stack-cost",
     category: "Comparison",
     title: "What it costs to rebuild boilerroom from separate tools",
