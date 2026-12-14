@@ -34,7 +34,7 @@ export function HeroSection() {
               className="inline-flex mb-6"
             >
               <Badge color="green" variant="soft" radius="full" size="2">
-                Built for manufacturing, industrial &amp; field sales teams
+                Built for manufacturing and industrial teams
               </Badge>
             </motion.div>
 
