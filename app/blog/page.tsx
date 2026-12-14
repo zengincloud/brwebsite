@@ -10,6 +10,54 @@ export const dynamic = "force-dynamic"
 
 const posts = [
   {
+    slug: "how-to-follow-up-on-a-quote",
+    category: "Playbook",
+    title: "How to follow up on a quote so it doesn’t go cold",
+    excerpt:
+      "Most quotes don’t get rejected. They get forgotten. Here’s a simple follow-up routine for manufacturing and industrial sales reps, with what to say at each step.",
+    readTime: "6 min read",
+  },
+  {
+    slug: "sales-software-for-manufacturers-and-distributors",
+    category: "Guide",
+    title: "Sales software for manufacturers and distributors: what to look for",
+    excerpt:
+      "Most sales tools are built for software startups. Here’s a plain-language guide to what manufacturers and distributors should actually look for.",
+    readTime: "7 min read",
+  },
+  {
+    slug: "how-to-get-sales-reps-to-use-the-crm",
+    category: "Guide",
+    title: "How to get your sales reps to actually use the CRM",
+    excerpt:
+      "If your reps avoid the CRM, the problem usually isn’t discipline. Here’s why it happens and how to fix it without nagging.",
+    readTime: "7 min read",
+  },
+  {
+    slug: "inside-sales-vs-outside-sales-for-industrial-companies",
+    category: "Guide",
+    title: "Inside sales vs outside sales for industrial companies",
+    excerpt:
+      "Most industrial sales teams run both inside and outside reps. Here’s what each role does, where the handoffs break, and how to make them work together.",
+    readTime: "7 min read",
+  },
+  {
+    slug: "how-to-cold-call-plant-managers-and-purchasing-managers",
+    category: "Playbook",
+    title: "How to cold call plant managers and purchasing managers",
+    excerpt:
+      "Industrial buyers are busy, skeptical, and rarely at a desk. Here’s how to prepare, what to say, and how to leave a voicemail that gets a callback.",
+    readTime: "8 min read",
+  },
+  {
+    slug: "salesforce-alternatives-for-small-manufacturers",
+    category: "Comparison",
+    title: "Salesforce alternatives for small manufacturers",
+    excerpt:
+      "Salesforce is powerful, but it can be heavy for a small industrial sales team. Here are your options, and why you may not need to replace it at all.",
+    readTime: "7 min read",
+  },
+  {
     slug: "how-a-building-materials-company-sells",
     category: "Playbook",
     title: "How a building materials company sells to contractors (and how it uses boilerroom to do it)",
@@ -149,14 +197,14 @@ export default function BlogPage() {
           </p>
         </section>
 
-        <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-32 space-y-6">
+        <section className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 pb-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
           {posts.map((post, i) => (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group flex flex-col rounded-2xl border border-[var(--sand-5)] bg-white p-8 hover:border-[var(--green-7)] hover:shadow-md transition-all"
+              className="group flex flex-col rounded-2xl border border-[var(--sand-5)] bg-white p-5 hover:border-[var(--green-7)] hover:shadow-md transition-all"
             >
-              <div className="flex items-center gap-3 mb-4">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-3">
                 <span className="text-xs font-semibold text-[var(--green-10)] uppercase tracking-widest">
                   {post.category}
                 </span>
@@ -165,11 +213,11 @@ export default function BlogPage() {
                 <span className="text-xs text-[var(--sand-8)]">·</span>
                 <span className="text-xs text-[var(--sand-9)]">{post.readTime}</span>
               </div>
-              <h2 className="text-xl font-bold text-[#1d1d1f] mb-3 leading-snug group-hover:text-[var(--green-10)] transition-colors">
+              <h2 className="text-base font-bold text-[#1d1d1f] mb-2 leading-snug group-hover:text-[var(--green-10)] transition-colors">
                 {post.title}
               </h2>
-              <p className="text-sm text-[var(--sand-11)] leading-relaxed flex-1">{post.excerpt}</p>
-              <div className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-[var(--green-10)]">
+              <p className="text-sm text-[var(--sand-11)] leading-relaxed flex-1 line-clamp-5">{post.excerpt}</p>
+              <div className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-[var(--green-10)]">
                 Read post
                 <ArrowRight className="w-4 h-4" />
               </div>

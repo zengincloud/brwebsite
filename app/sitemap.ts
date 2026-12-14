@@ -1,45 +1,33 @@
 import type { MetadataRoute } from "next"
+import { readdirSync, statSync, existsSync } from "node:fs"
+import path from "node:path"
 
 const BASE = "https://boilerroom.ai"
 
-const pages = [
-  "",
-  "/about",
-  "/pricing",
-  "/demo",
-  "/case-studies",
-  "/playbooks",
-  "/find",
-  "/dial",
-  "/sequence",
-  "/mobile",
-  "/careers",
-  "/resources",
-  "/resources/cold-call-practice",
-  "/resources/outbound-calculator",
-  "/blog",
-]
+// Routes to keep out of the sitemap (still reachable by direct link).
+const EXCLUDE = new Set<string>([])
 
-// Blog posts.
-const posts = [
-  "apollo-alternatives",
-  "best-alternatives-to-apollo",
-  "best-free-b2b-prospecting-tools",
-  "boilerroom-vs-outreach",
-  "build-your-own-boilerroom-stack-cost",
-  "how-a-building-materials-company-sells",
-  "how-to-get-your-first-sdr-job",
-  "how-to-make-your-first-cold-call",
-  "how-to-sell-to-manufacturers",
-  "outreach-alternatives-for-small-sales-teams",
-  "sales-tools-with-built-in-dialer",
-  "smb-vs-mid-market-vs-enterprise-sales",
-  "the-power-of-boilerroom",
-  "what-is-gtm",
-]
+// Walks the app/ folder and collects every folder that contains a page file.
+// Skips /api, dynamic segments like [slug], and private folders starting with _.
+function collectRoutes(dir: string, route = ""): string[] {
+  const routes: string[] = []
+  if (["page.tsx", "page.ts", "page.jsx", "page.js"].some((f) => existsSync(path.join(dir, f)))) {
+    routes.push(route)
+  }
+  for (const name of readdirSync(dir)) {
+    const full = path.join(dir, name)
+    if (!statSync(full).isDirectory()) continue
+    if (name === "api" || name.startsWith("_") || name.startsWith("[")) continue
+    // Route groups like (marketing) don't appear in the URL.
+    const isGroup = name.startsWith("(") && name.endsWith(")")
+    routes.push(...collectRoutes(full, isGroup ? route : `${route}/${name}`))
+  }
+  return routes
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [...pages, ...posts.map((s) => `/blog/${s}`)].map((path) => ({
-    url: `${BASE}${path}`,
-  }))
+  return collectRoutes(path.join(process.cwd(), "app"))
+    .filter((r) => !EXCLUDE.has(r))
+    .sort()
+    .map((r) => ({ url: `${BASE}${r}` }))
 }
