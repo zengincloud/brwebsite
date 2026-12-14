@@ -30,13 +30,13 @@ export function CtaSection({ variant = "default" }: CtaSectionProps) {
           className={`mb-4 tracking-tight ${isFinal ? "text-white" : "text-white"}`}
         >
           {isFinal
-            ? "More Pipeline Starts With Better Execution"
-            : "Cold outbound is the handshake of a good company — make sure it's a good one"}
+            ? "More Customer Conversations Start Here"
+            : "Every deal starts with a conversation. Make it a good one."}
         </Heading>
 
         {isFinal && (
           <Text size="4" align="center" className="text-white/70 block mb-8">
-            No 10-tab setup. No handoffs between tools. One workflow for the whole team.
+            No 10-tab setup. No handoffs between tools. One place for the whole team.
           </Text>
         )}
         {!isFinal && <div className="mb-8" />}

@@ -7,21 +7,21 @@ import CookieBanner from "@/components/cookie-banner"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "boilerroom | Execute Faster",
+  title: "boilerroom | Sales software for manufacturing & industrial teams",
   description:
-    "boilerroom consolidates prospecting, sequencing, dialing, and follow-up into one workflow so reps spend more time selling",
+    "boilerroom puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
   generator: "v0.app",
 
   openGraph: {
-    title: "boilerroom | Superhuman Outbounding",
+    title: "boilerroom | Less admin. More customer conversations.",
     description:
-      "boilerroom consolidates prospecting, sequencing, dialing, and follow-up into one workflow so reps spend more time selling",
+      "boilerroom puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "boilerroom - Superhuman Outbounding",
+        alt: "boilerroom - Less admin. More customer conversations.",
       },
     ],
     type: "website",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "boilerroom | Superhuman Outbounding",
+    title: "boilerroom | Less admin. More customer conversations.",
     description:
-      "boilerroom consolidates prospecting, sequencing, dialing, and follow-up into one workflow so reps spend more time selling",
+      "boilerroom puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
     images: ["/og-image.png"],
   },
 

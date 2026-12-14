@@ -34,7 +34,7 @@ export function HeroSection() {
               className="inline-flex mb-6"
             >
               <Badge color="green" variant="soft" radius="full" size="2">
-                Built by former SDRs · Used by top outbound teams
+                Built for manufacturing, industrial &amp; field sales teams
               </Badge>
             </motion.div>
 
@@ -48,7 +48,7 @@ export function HeroSection() {
                 weight="bold"
                 className="tracking-tight text-balance mb-6"
               >
-                More Pipeline.<br />Less Tools.
+                Stop losing deals to the follow-up you forgot.
               </Heading>
             </motion.div>
 
@@ -59,7 +59,7 @@ export function HeroSection() {
               className="mb-10"
             >
               <Text size="4" color="gray" className="text-pretty block leading-relaxed">
-                boilerroom consolidates prospecting, sequencing, dialing, and follow-up into one workflow so reps spend more time selling
+                boilerroom puts your reps&apos; calls, follow-ups, and notes in one place, so they spend less time on admin and more time with customers.
               </Text>
             </motion.div>
 

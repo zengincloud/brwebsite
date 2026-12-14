@@ -3,12 +3,16 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqs = [
   {
-    question: "Is boilerroom replacing our sales tools?",
-    answer: "boilerroom consolidates outbound execution into one workflow. It can replace parts of your stack or sit on top — your choice.",
+    question: "What do \"prospecting\" and \"sequencing\" mean?",
+    answer: "Prospecting is finding the right contacts at the companies you want to sell to. Sequencing is a set of follow-ups (calls, emails, LinkedIn messages) scheduled in order, so no lead or quote goes quiet.",
+  },
+  {
+    question: "Is boilerroom replacing our CRM?",
+    answer: "No. Keep Salesforce, HubSpot, or whatever you use today. boilerroom sits alongside it and fills it in for your reps, so there's no extra data entry.",
   },
   {
     question: "Does this automate outreach or messaging?",
-    answer: "No. Reps still sell. boilerroom removes the friction around execution.",
+    answer: "No. Reps still sell. boilerroom handles the busywork around it: reminders, lookups, and logging.",
   },
   {
     question: "How long does setup take?",
@@ -20,7 +24,7 @@ const faqs = [
   },
   {
     question: "Who is this best for?",
-    answer: "Outbound teams running volume who want more pipeline per rep without more tools.",
+    answer: "Sales teams at manufacturers, industrial suppliers, distributors, and field services companies: inside and outside reps, and the sales managers and revenue leaders who run them.",
   },
   {
     question: "Where does your contact data come from?",
@@ -28,7 +32,7 @@ const faqs = [
   },
   {
     question: "Does this work with our CRM?",
-    answer: "Yes. boilerroom integrates with HubSpot and Salesforce. Activity, call notes, and outcomes sync to your CRM automatically — no manual logging, no data entry.",
+    answer: "Yes. boilerroom integrates with HubSpot and Salesforce. Calls, notes, and outcomes sync to your CRM automatically, with no manual logging.",
   },
 ]
 

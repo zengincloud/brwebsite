@@ -7,37 +7,37 @@ const features = [
   {
     number: "01",
     title: "Power Dialer",
-    description: "Dial at volume with a wide selection of local area codes. Auto-skip bad numbers, leave pre-recorded voicemails, and move to the next prospect without breaking stride.",
+    description: "Work through your call list fast, with local area codes so customers pick up. It skips bad numbers, leaves pre-recorded voicemails, and moves to the next call without you dialing a thing.",
   },
   {
     number: "02",
     title: "Prospecting",
-    description: "Find and enrich contacts in seconds. Waterfall enrichment across 30+ providers and 1B+ profiles means you never hit a dead end on a prospect — no spreadsheets, no manual research, no bounced emails.",
+    description: "Find the right contacts at your target companies. Get verified phone numbers and emails in seconds, pulled from 30+ data providers, so there are no spreadsheets, no manual research, and no bounced emails.",
   },
   {
     number: "03",
     title: "Sequencing",
-    description: "Coordinate calls, emails, and LinkedIn touches in a single automated sequence. Every step runs on schedule so no follow-up slips through the cracks.",
+    description: "Set up a series of follow-ups (calls, emails, and LinkedIn messages) that run on schedule. Quotes, leads, and reorders don't go quiet because someone got busy.",
   },
   {
     number: "04",
     title: "Call Recording",
-    description: "Every call logged, recorded, and searchable. Coach reps on real conversations, surface winning talk tracks, and never lose context on a deal.",
+    description: "Every call logged, recorded, and searchable. Coach reps on real conversations, share what's working, and never lose track of what was promised.",
   },
   {
     number: "05",
     title: "CRM Sync",
-    description: "Activity, notes, and outcomes push to HubSpot or Salesforce automatically. Reps stop doing data entry and managers get a live, accurate view of pipeline.",
+    description: "Calls, notes, and outcomes land in HubSpot or Salesforce automatically. Keep your CRM without making reps feed it, and get an accurate view of what's in the pipeline.",
   },
   {
     number: "06",
     title: "Chrome Extension",
-    description: "On any LinkedIn profile, pull verified contact info in one click — then sequence them, save as a contact, or do both. No copy-pasting, no switching tabs.",
+    description: "Looking at someone on LinkedIn? One click pulls their verified phone and email. Then add them to a follow-up sequence, save them as a contact, or both. No copy-pasting.",
   },
   {
     number: "07",
     title: "AI Roleplay",
-    description: "Practice cold calls against AI personas that push back like real buyers. Get live coaching, call scores, and shareable session replays — so reps improve before they ever dial a real prospect.",
+    description: "Practice the tough calls, like price pushback, "just send me a quote," or "we're happy with our distributor," before the real one. Get a score and a replay to share with your team.",
   },
 ]
 
@@ -60,15 +60,15 @@ export function SolutionSection() {
       />
       <div className="max-w-5xl mx-auto">
         <div className="mb-16">
-          <SectionBadge>So how do you get more meetings?</SectionBadge>
+          <SectionBadge>What does it actually do?</SectionBadge>
           <Heading size="8" weight="bold" className="tracking-tight max-w-2xl">
-            Let your reps live in one place for everything.
+            One place for everything your reps do to win business.
           </Heading>
           <Text size="4" color="gray" className="mt-4 max-w-2xl block leading-relaxed">
-            Prospect, dial, sequence, record, and sync — all in one place.
+            Find contacts, call, follow up, record, and sync, all in one place.
           </Text>
           <Text size="4" color="gray" className="mt-3 max-w-2xl block leading-relaxed">
-            Surface prior conversations, reference recent news/social activity, and reach out with real context. No generic AI spray-and-pray blasts. No bloated stack.
+            See past conversations and recent company news so reps reach out with real context. No generic blast emails. No pile of tools.
           </Text>
         </div>
 
@@ -97,7 +97,7 @@ export function SolutionSection() {
 
         <div className="pt-12">
           <Text size="5" weight="bold" className="block text-[#1d1d1f] text-center leading-relaxed italic">
-            Methodical outreach that lets you focus on increasing real sales conversations
+            Less admin. More conversations with the people who buy.
           </Text>
         </div>
       </div>

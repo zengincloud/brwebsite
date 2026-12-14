@@ -24,11 +24,11 @@ function SmartFollowupCard() {
         {/* Contact header */}
         <div className="px-5 py-4 border-b border-[var(--sand-4)] bg-[var(--sand-2)] flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-[var(--green-3)] flex items-center justify-center text-sm font-semibold text-[var(--green-11)] shrink-0">
-            M
+            D
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-sm font-semibold text-[#1d1d1f]">Marcus Webb</p>
-            <p className="text-[11px] text-[var(--sand-10)]">VP of Sales · TechCorp</p>
+            <p className="text-sm font-semibold text-[#1d1d1f]">Dale Kowalski</p>
+            <p className="text-[11px] text-[var(--sand-10)]">Plant Manager · Midwest Fabrication</p>
           </div>
           <span className="text-[10px] px-2 py-0.5 rounded-full bg-[var(--green-3)] text-[var(--green-11)] font-medium shrink-0">
             High Priority
@@ -45,7 +45,7 @@ function SmartFollowupCard() {
             </div>
             <div className="flex items-start gap-2">
               <Clock className="w-3 h-3 text-[var(--sand-10)] mt-0.5 shrink-0" />
-              <p className="text-xs text-[var(--sand-11)]">Agreed to meeting in Q2 — asked for ROI breakdown and a case study before then.</p>
+              <p className="text-xs text-[var(--sand-11)]">Asked for pricing on a 500-unit order and the spec sheet. Wants a decision before next quarter's budget.</p>
             </div>
           </div>
         </div>
@@ -59,7 +59,7 @@ function SmartFollowupCard() {
             <div>
               <p className="text-[11px] font-semibold text-[var(--green-10)] mb-1">Suggested action</p>
               <p className="text-sm text-[#1d1d1f] leading-snug">
-                Send follow-up email with ROI one-pager and case study, then drop a calendar invite for next week?
+                Send the quote and spec sheet, then book a call for next week?
               </p>
             </div>
           </div>
@@ -92,15 +92,15 @@ export function FollowupSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left: text */}
           <div>
-            <SectionBadge>Smart Prospecting</SectionBadge>
+            <SectionBadge>Follow-Ups</SectionBadge>
             <Heading size="7" weight="bold" className="tracking-tight mb-4 text-[#1d1d1f]">
               Never miss a follow-up again
             </Heading>
             <Text size="4" color="gray" className="block leading-relaxed mb-3">
-              Manage all prospects flagged for reminder from a unified platform, automatically prioritized so reps know where to act first.
+              Every quote, lead, and promised callback in one list, sorted so reps know who to call first.
             </Text>
             <Text size="4" color="gray" className="block leading-relaxed">
-              Use AI-assisted follow-ups to respond faster, find new champions, and send contextual messages.
+              Suggested next steps, based on the last conversation, help reps reply faster and with context. The rep reviews and sends.
             </Text>
           </div>
 

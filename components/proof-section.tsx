@@ -2,19 +2,19 @@ import { Heading, Text, Grid, Card } from "@radix-ui/themes"
 import { SectionBadge } from "@/components/section-badge"
 
 const metrics = [
-  { value: "50%", label: "Less time on manual work — research, data entry, and tool-switching" },
-  { value: "2×", label: "More time actually talking to prospects, not prepping to talk to them" },
-  { value: "1.5×", label: "Territory coverage per rep — same headcount, more ground covered" },
-  { value: "More", label: "Pipeline built without adding a single new hire" },
+  { value: "[XX]%", label: "Less time on admin, data entry, and switching between tools [placeholder]" },
+  { value: "[X]×", label: "More time talking to customers, not prepping to talk to them [placeholder]" },
+  { value: "[X]×", label: "More accounts covered per rep, same headcount [placeholder]" },
+  { value: "[XX]%", label: "Fewer quotes and leads going cold [placeholder]" },
 ]
 
 export function ProofSection() {
   return (
     <section id="proof" className="py-28 px-4 sm:px-6 lg:px-8 bg-[var(--sand-2)]">
       <div className="max-w-5xl mx-auto">
-        <SectionBadge>But how does fewer tools mean more meetings?</SectionBadge>
+        <SectionBadge>What changes for your team?</SectionBadge>
         <Heading size="8" weight="bold" className="tracking-tight mb-14">
-          By narrowing your sellers' scope to just revenue generating activities.
+          Reps spend their day with customers, not in software.
         </Heading>
 
         <Grid columns={{ initial: "1", sm: "2", lg: "4" }} gap="5" className="mb-16">
@@ -33,7 +33,7 @@ export function ProofSection() {
         <div className="max-w-3xl">
           <blockquote className="pl-6 border-l-4 border-[var(--green-9)]">
             <Text size="4" className="text-[#1d1d1f] block mb-3 leading-relaxed">
-              Stop managing activity and start managing outcomes. Create predictable pipeline.
+              &ldquo;[Customer quote goes here: a sales manager or owner at a manufacturer, distributor, or field services company.]&rdquo; — [Name], [Title], [Company]
             </Text>
           </blockquote>
         </div>

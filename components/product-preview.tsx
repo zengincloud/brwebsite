@@ -189,7 +189,7 @@ function DialerView() {
 // ── Emailer ──────────────────────────────────────────────────────────────────
 function EmailerView() {
   const emails = [
-    { name: "Marcus Webb", company: "TechCorp", subject: "Following up on our conversation", time: "2:30 PM", tag: "High Priority", tagColor: "bg-red-50 text-red-600", active: true },
+    { name: "Marcus Webb", company: "Acme Corp", subject: "Following up on our conversation", time: "2:30 PM", tag: "High Priority", tagColor: "bg-red-50 text-red-600", active: true },
     { name: "Sarah Smith", company: "Innovate LLC", subject: "Your recent demo request", time: "4:15 PM", tag: "Demo Follow-up", tagColor: "bg-[var(--sand-3)] text-[var(--sand-11)]", active: false },
     { name: "Michael Chen", company: "Global Industries", subject: "Introducing our enterprise solution", time: "Tomorrow", tag: "Sequence Step 2", tagColor: "bg-[var(--sand-3)] text-[var(--sand-11)]", active: false },
   ]

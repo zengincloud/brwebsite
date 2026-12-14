@@ -2,7 +2,6 @@
 
 import { Heading, Text, Grid } from "@radix-ui/themes"
 import { SectionBadge } from "@/components/section-badge"
-import { SavingsCalculator } from "@/components/savings-calculator"
 
 export function PainSection() {
   return (
@@ -13,15 +12,15 @@ export function PainSection() {
           <div className="hidden sm:block absolute left-1/2 top-0 bottom-0 w-px bg-[var(--sand-5)]" />
           <Grid columns={{ initial: "1", sm: "2" }} gap="9">
             <div>
-              <SectionBadge>The ugly truth</SectionBadge>
+              <SectionBadge>Sound familiar?</SectionBadge>
               <Heading size="8" weight="bold" className="tracking-tight mb-4">
-                Outbound is Broken.
+                Selling shouldn&apos;t feel like data entry.
               </Heading>
               <Heading size="9" weight="bold" className="text-[#1d1d1f] mb-2">
-                68%
+                [XX]%
               </Heading>
               <Text size="3" color="gray">
-                of rep time wasted on admin, research, and prep
+                of rep time goes to admin, paperwork, and CRM entry [placeholder: add sourced stat]
               </Text>
             </div>
             <div>
@@ -37,19 +36,15 @@ export function PainSection() {
                 More than
               </Heading>
               <Heading size="9" weight="bold" className="text-[#1d1d1f] mb-2">
-                6 hrs
+                [X] hrs
               </Heading>
               <Text size="3" color="gray">
-                per day jumping between logins and tools to research an account or prospect
+                per week chasing quotes, leads, and callbacks across email, spreadsheets, and the CRM [placeholder: add sourced stat]
               </Text>
             </div>
           </Grid>
         </div>
 
-        {/* Savings Calculator */}
-        <div className="border-t border-[var(--sand-5)] pt-10">
-          <SavingsCalculator />
-        </div>
       </div>
     </section>
   )
