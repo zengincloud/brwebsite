@@ -7,6 +7,7 @@ import CookieBanner from "@/components/cookie-banner"
 import "./globals.css"
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://boilerroom.ai"),
   title: "boilerroom | Sales software for manufacturing, industrial & field services teams",
   description:
     "boilerroom puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
