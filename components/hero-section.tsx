@@ -48,7 +48,7 @@ export function HeroSection() {
                 weight="bold"
                 className="tracking-tight text-balance mb-6"
               >
-                Stop losing deals to the follow-up you forgot.
+                More Revenue.<br />Less Project Management.
               </Heading>
             </motion.div>
 
