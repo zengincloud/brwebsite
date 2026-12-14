@@ -13,9 +13,9 @@ export function PainSection() {
           <div className="hidden sm:block absolute left-1/2 top-0 bottom-0 w-px bg-[var(--sand-5)]" />
           <Grid columns={{ initial: "1", sm: "2" }} gap="9">
             <div>
-              <SectionBadge>Sound familiar?</SectionBadge>
+              <SectionBadge>The problem</SectionBadge>
               <Heading size="8" weight="bold" className="tracking-tight mb-4">
-                Selling shouldn&apos;t feel like data entry.
+                Reps spend more time managing ongoing projects than following up on deals.
               </Heading>
               <Heading size="9" weight="bold" className="text-[#1d1d1f] mb-2">
                 40%
