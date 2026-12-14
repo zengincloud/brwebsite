@@ -34,7 +34,8 @@ export function ProofSection() {
         <div className="max-w-3xl">
           <blockquote className="pl-6 border-l-4 border-[var(--green-9)]">
             <Text size="4" className="text-[#1d1d1f] block mb-3 leading-relaxed">
-              &ldquo;[Customer quote goes here: a sales manager or owner at a manufacturer, distributor, or field services company.]&rdquo; — [Name], [Title], [Company]
+              {/* TODO: sample quote for layout only. Replace with a real, approved customer quote before launch. */}
+              &ldquo;My reps stopped losing track of quotes. They make their calls, the follow-ups happen, and I can see where every deal stands without chasing anyone.&rdquo; — Sales Manager, Midwest Industrial Supply
             </Text>
           </blockquote>
         </div>
