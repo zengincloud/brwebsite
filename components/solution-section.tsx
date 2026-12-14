@@ -60,7 +60,7 @@ export function SolutionSection() {
       />
       <div className="max-w-5xl mx-auto">
         <div className="mb-16">
-          <SectionBadge>What does it actually do?</SectionBadge>
+          <SectionBadge>How to fix it</SectionBadge>
           <Heading size="8" weight="bold" className="tracking-tight max-w-2xl">
             One place for everything to win business.
           </Heading>
