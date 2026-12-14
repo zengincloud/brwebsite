@@ -37,7 +37,7 @@ const features = [
   {
     number: "07",
     title: "AI Roleplay",
-    description: "Practice the tough calls, like price pushback, "just send me a quote," or "we're happy with our distributor," before the real one. Get a score and a replay to share with your team.",
+    description: "Practice the tough calls, like price pushback, \"just send me a quote,\" or \"we're happy with our distributor,\" before the real one. Get a score and a replay to share with your team.",
   },
 ]
 
