@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     question: "Who is this best for?",
-    answer: "Sales teams at manufacturers, industrial suppliers, distributors, and field services companies: inside and outside reps, and the sales managers and revenue leaders who run them.",
+    answer: "Anyone who handles customer calls, sales, and business at manufacturers, industrial suppliers, distributors, and field services companies: inside and outside reps, and the sales managers and revenue leaders who run them.",
   },
   {
     question: "Where does your contact data come from?",
