@@ -32,19 +32,19 @@ export default function BuildingMaterialsSalesPage() {
 
           <p className="text-sm text-[var(--sand-9)] mb-10">December 13, 2026 · 7 min read</p>
 
-          {/* TODO: this is an illustrative example company, not a real customer. Replace with a real case study when we have one. */}
+          {/* TODO: company-specific details (yards, delivery radius, team makeup, quote sequence) were drafted without customer input. Verify with the customer before this goes public. */}
           <div className="space-y-5 text-base text-[var(--sand-12)] leading-relaxed">
 
             <p>
               Selling building materials is a relationship business. A contractor picks the supplier whose rep answers the phone, remembers the last job, and gets the quote back before the bid is due. The rep who follows up wins. The rep who forgot loses the job to the yard down the road.
             </p>
             <p>
-              This post walks through how a typical regional building materials supplier finds new customers, who it sells to, and how its reps use boilerroom to keep that routine from falling apart. The company in this example is illustrative, a composite of how teams like this work, but the workflow is real.
+              This post walks through how a building materials supplier from Langley, BC finds new customers, who it sells to, and how its reps use boilerroom to keep that routine from falling apart.
             </p>
 
             <h2 className="text-2xl font-bold text-[#1d1d1f] pt-8">The company</h2>
             <p>
-              Picture a regional supplier of lumber, drywall, roofing, insulation, and concrete products. It has two yards, a handful of outside reps who visit job sites, and a small inside sales team that handles quotes and phone orders. Most revenue comes from repeat customers. Growth means winning new accounts in a market where every contractor already has a supplier they half-trust.
+              The company is a regional supplier of lumber, drywall, roofing, insulation, and concrete products, based in Langley, BC. It has two yards, a handful of outside reps who visit job sites, and a small inside sales team that handles quotes and phone orders. Most revenue comes from repeat customers. Growth means winning new accounts in a market where every contractor already has a supplier they half-trust.
             </p>
 
             <h2 className="text-2xl font-bold text-[#1d1d1f] pt-8">Who they sell to: the ideal customer profile</h2>

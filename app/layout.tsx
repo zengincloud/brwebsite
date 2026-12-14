@@ -7,7 +7,7 @@ import CookieBanner from "@/components/cookie-banner"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "boilerroom | Sales software for manufacturing & industrial teams",
+  title: "boilerroom | Sales software for manufacturing, industrial & field services teams",
   description:
     "boilerroom puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
   generator: "v0.app",
@@ -41,6 +41,20 @@ export const metadata: Metadata = {
   },
 }
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "boilerroom",
+  applicationCategory: "BusinessApplication",
+  description:
+    "Sales software that puts calls, follow-ups, and notes in one place so manufacturing, industrial, and field services sales reps spend less time on admin and more time with customers.",
+  audience: {
+    "@type": "BusinessAudience",
+    audienceType:
+      "Sales reps, sales managers, and revenue leaders at manufacturing, industrial, distribution, and field services companies",
+  },
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -52,6 +66,10 @@ export default function RootLayout({
         <Theme accentColor="green" grayColor="sand" appearance="light" radius="large" scaling="100%">
           {children}
         </Theme>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <Analytics />
         <CookieBanner />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-JDLS2XH893" strategy="afterInteractive" />
